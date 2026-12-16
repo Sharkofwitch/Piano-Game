@@ -1,57 +1,51 @@
 # Piano Game
 
-## Beschreibung
+Eine einfache Umsetzung des Spiels **Piano Tiles** im Browser: Noten
+(„Tiles") fallen auf vier Bahnen herunter und müssen im richtigen Moment
+mit der passenden Taste getroffen werden, um Punkte zu sammeln. Ziel ist
+es, so viele Noten wie möglich zu treffen, bevor das Spiel endet.
 
-Dies ist eine einfache Umsetzung des bekannten Spiels **Piano Tiles**, bei dem der Spieler Noten (oder "Tiles") auf drei Bahnen schnell drücken muss, um Punkte zu sammeln. Das Spiel wird durch Tastendrücke gesteuert, wobei für jede Bahn eine bestimmte Taste zugeordnet ist. Bei jedem richtigen Tastendruck steigt der Punktestand. Ziel ist es, so viele Noten wie möglich zu treffen, bevor das Spiel endet.
-
-Das Spiel wurde mit HTML5, CSS und JavaScript erstellt und kann einfach in einem Browser gespielt werden.
+Ein kleines Lernprojekt mit HTML5, CSS und Vanilla JavaScript (Canvas) —
+keine Build-Tools, keine Abhängigkeiten.
 
 ## Funktionen
 
-- **3 Bahnen**: Noten erscheinen auf drei unterschiedlichen Bahnen.
-- **Punktesystem**: Für jeden korrekt getroffenen "Tile" wird der Punktestand erhöht.
-- **Einfache Steuerung**: Steuere das Spiel mit den Tasten **A**, **S**, **D**, und **F**.
-- **Start/Pause**: Das Spiel kann jederzeit gestartet und pausiert werden.
-- **Musik**: Eine Hintergrundmusik läuft während des Spiels.
+- **4 Bahnen**, gesteuert mit den Tasten **A**, **S**, **D** und **F**
+- **Punktesystem**: Jeder korrekt getroffene Tile erhöht den Punktestand
+- **Start/Pause** über den START-Button (wechselt zu PAUSE)
+- **Hintergrundmusik** (`MUSIC.mp3`) während des Spiels
 
-## Installation und Nutzung
+## Spielen
 
-1. **Repository klonen**:
-   Um das Projekt lokal auszuführen, klone dieses Repository auf deinen Computer:
+```bash
+git clone https://github.com/Sharkofwitch/Piano-Game.git
+cd Piano-Game
+```
 
-   ```bash
-   git clone https://github.com/Sharkofwitch/Piano-Game.git
-   cd piano-tiles
-   ```
+Dann `index.html` im Browser öffnen — oder das Verzeichnis über einen
+lokalen Webserver ausliefern (z. B. VS Code Live Server).
 
-2. **Dateien öffnen**:
-   Öffne die Datei `index.html` in deinem Webbrowser.
+| Taste | Bahn |
+| --- | --- |
+| **A** | 1 |
+| **S** | 2 |
+| **D** | 3 |
+| **F** | 4 |
 
-   Du kannst das Projekt auch in einem lokalen Webserver wie [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) für eine dynamische Ansicht ausführen.
+## Dateien
 
-3. **Steuerung**:
-   - **A**: Erste Bahn
-   - **S**: Zweite Bahn
-   - **D**: Dritte Bahn
-   - **F**: Vierte Bahn (optional je nach Projektversion)
+| Datei | Beschreibung |
+| --- | --- |
+| `index.html` | Seite und Canvas-Elemente |
+| `game.js` | Spiellogik (Tiles, Punkte, Steuerung) |
+| `MUSIC.mp3` | Hintergrundmusik |
 
-4. **Starten/Pausieren**:
-   Klicke auf den **START**-Button, um das Spiel zu starten. Der Button wechselt dann zu **PAUSE**, sodass du das Spiel jederzeit anhalten kannst.
+## Mögliche Erweiterungen
 
-## Technologie
+- Touch-Steuerung für mobile Geräte
+- Punkte speichern und Rangliste
+- Schwierigkeitsgrade
 
-- **HTML5** für das Markup
-- **CSS3** für das Styling und die Gestaltung der Benutzeroberfläche
-- **JavaScript** für die Spiellogik und Interaktivität
+## Lizenz
 
-## Lizenzen
-
-Das Projekt ist unter der [MIT-Lizenz](LICENSE) lizenziert.
-
-## Verbesserungen
-
-Das Projekt kann in Zukunft durch folgende Funktionen erweitert werden:
-- **Touch-Steuerung** für mobile Geräte
-- **Punkte speichern** und Rangliste
-- **Schwierigkeitsgrade** für fortgeschrittene Spieler
-- **Mehr Bahnen** und kompliziertere Spielmechanismen
+MIT — siehe [LICENSE](LICENSE).
