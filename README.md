@@ -1,57 +1,80 @@
-# Piano Game
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-v2-dark.svg">
+  <img src="assets/readme/hero-v2-light.svg" width="100%" alt="Piano Game — Piano Tiles im Browser">
+</picture>
 
-## Beschreibung
+<p align="center"><sub>HTML5 · CSS · VANILLA JAVASCRIPT · CANVAS · MIT</sub></p>
 
-Dies ist eine einfache Umsetzung des bekannten Spiels **Piano Tiles**, bei dem der Spieler Noten (oder "Tiles") auf drei Bahnen schnell drücken muss, um Punkte zu sammeln. Das Spiel wird durch Tastendrücke gesteuert, wobei für jede Bahn eine bestimmte Taste zugeordnet ist. Bei jedem richtigen Tastendruck steigt der Punktestand. Ziel ist es, so viele Noten wie möglich zu treffen, bevor das Spiel endet.
+Eine einfache Umsetzung des Spiels **Piano Tiles** im Browser: Noten
+(„Tiles") fallen auf vier Bahnen herunter und müssen im richtigen Moment
+mit der passenden Taste getroffen werden, um Punkte zu sammeln. Ziel ist
+es, so viele Noten wie möglich zu treffen, bevor das Spiel endet.
 
-Das Spiel wurde mit HTML5, CSS und JavaScript erstellt und kann einfach in einem Browser gespielt werden.
+Ein kleines Lernprojekt mit HTML5, CSS und Vanilla JavaScript (Canvas) —
+keine Build-Tools, keine Abhängigkeiten.
 
-## Funktionen
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-v2-dark.svg">
+  <img src="assets/readme/divider-v2-light.svg" width="100%" alt="">
+</picture>
 
-- **3 Bahnen**: Noten erscheinen auf drei unterschiedlichen Bahnen.
-- **Punktesystem**: Für jeden korrekt getroffenen "Tile" wird der Punktestand erhöht.
-- **Einfache Steuerung**: Steuere das Spiel mit den Tasten **A**, **S**, **D**, und **F**.
-- **Start/Pause**: Das Spiel kann jederzeit gestartet und pausiert werden.
-- **Musik**: Eine Hintergrundmusik läuft während des Spiels.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/header-funktionen-v2-dark.svg">
+  <img src="assets/readme/header-funktionen-v2-light.svg" width="100%" alt="01 Funktionen">
+</picture>
 
-## Installation und Nutzung
+- **4 Bahnen**, gesteuert mit den Tasten **A**, **S**, **D** und **F**
+- **Punktesystem**: Jeder korrekt getroffene Tile erhöht den Punktestand
+- **Start/Pause** über den START-Button (wechselt zu PAUSE)
+- **Hintergrundmusik** (`MUSIC.mp3`) während des Spiels
 
-1. **Repository klonen**:
-   Um das Projekt lokal auszuführen, klone dieses Repository auf deinen Computer:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/chips-v2-dark.svg">
+  <img src="assets/readme/chips-v2-light.svg" width="100%" alt="Technik: HTML5, CSS, Vanilla JavaScript, Canvas">
+</picture>
 
-   ```bash
-   git clone https://github.com/Sharkofwitch/Piano-Game.git
-   cd piano-tiles
-   ```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/header-spielen-v2-dark.svg">
+  <img src="assets/readme/header-spielen-v2-light.svg" width="100%" alt="02 Spielen">
+</picture>
 
-2. **Dateien öffnen**:
-   Öffne die Datei `index.html` in deinem Webbrowser.
+```bash
+git clone https://github.com/Sharkofwitch/Piano-Game.git
+cd Piano-Game
+```
 
-   Du kannst das Projekt auch in einem lokalen Webserver wie [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) für eine dynamische Ansicht ausführen.
+Dann `index.html` im Browser öffnen — oder das Verzeichnis über einen
+lokalen Webserver ausliefern (z. B. VS Code Live Server).
 
-3. **Steuerung**:
-   - **A**: Erste Bahn
-   - **S**: Zweite Bahn
-   - **D**: Dritte Bahn
-   - **F**: Vierte Bahn (optional je nach Projektversion)
+| Taste | Bahn |
+| --- | --- |
+| **A** | 1 |
+| **S** | 2 |
+| **D** | 3 |
+| **F** | 4 |
 
-4. **Starten/Pausieren**:
-   Klicke auf den **START**-Button, um das Spiel zu starten. Der Button wechselt dann zu **PAUSE**, sodass du das Spiel jederzeit anhalten kannst.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/header-dateien-v2-dark.svg">
+  <img src="assets/readme/header-dateien-v2-light.svg" width="100%" alt="03 Dateien">
+</picture>
 
-## Technologie
+| Datei | Beschreibung |
+| --- | --- |
+| `index.html` | Seite und Canvas-Elemente |
+| `game.js` | Spiellogik (Tiles, Punkte, Steuerung) |
+| `MUSIC.mp3` | Hintergrundmusik |
 
-- **HTML5** für das Markup
-- **CSS3** für das Styling und die Gestaltung der Benutzeroberfläche
-- **JavaScript** für die Spiellogik und Interaktivität
+## Mögliche Erweiterungen
 
-## Lizenzen
+- Touch-Steuerung für mobile Geräte
+- Punkte speichern und Rangliste
+- Schwierigkeitsgrade
 
-Das Projekt ist unter der [MIT-Lizenz](LICENSE) lizenziert.
+## Lizenz
 
-## Verbesserungen
+MIT — siehe [LICENSE](LICENSE).
 
-Das Projekt kann in Zukunft durch folgende Funktionen erweitert werden:
-- **Touch-Steuerung** für mobile Geräte
-- **Punkte speichern** und Rangliste
-- **Schwierigkeitsgrade** für fortgeschrittene Spieler
-- **Mehr Bahnen** und kompliziertere Spielmechanismen
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/footer-v2-dark.svg">
+  <img src="assets/readme/footer-v2-light.svg" width="100%" alt="Jakob Szarkowicz · @Sharkofwitch">
+</picture>
